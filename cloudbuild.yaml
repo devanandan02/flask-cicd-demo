@@ -1,5 +1,5 @@
 steps:
-  # ── STEP 1: Install Python dependencies ─────────────────────────────────
+  # ── STEP 1: Install all Python dependencies ─────────────────────────────────
   - name: 'python:3.11-slim'
     id: install
     entrypoint: pip
